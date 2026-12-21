@@ -1,0 +1,113 @@
+{
+  "githubUsername": "dinovnmw",
+  "name": "DinoPhan",
+  "role": "Student Developer | Web & Software Development",
+  "location": "Ho Chi Minh City, Vietnam",
+  "photo": "profile/gojo.jpg",
+  "about": [
+    {
+      "message": "Building web apps, developer tools and browser games",
+      "date": "today"
+    },
+    {
+      "message": "Learning software architecture, JavaScript and UI engineering",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped DinoQuiz and personal development experiments",
+      "date": "recently"
+    },
+    {
+      "message": "Started building software projects",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "HTML5",
+    "CSS3",
+    "Python",
+    "PHP",
+    "C++",
+    "React",
+    "Three.js",
+    "Git",
+    "GitHub",
+    "MySQL",
+    "Vite",
+    "PySide6",
+    "VS Code"
+  ],
+  "projects": [
+    {
+      "name": "DinoQuiz",
+      "url": "https://github.com/dinovnmw/DinoQuiz",
+      "description": "A quiz platform project focused on interactive learning.",
+      "language": "JavaScript",
+      "tags": [
+        "Web App",
+        "Education",
+        "UI"
+      ]
+    },
+    {
+      "name": "DinoFPS",
+      "url": "",
+      "description": "A browser FPS prototype with low-poly environments and multiplayer experiments.",
+      "language": "JavaScript",
+      "tags": [
+        "Game Dev",
+        "Three.js",
+        "FPS"
+      ]
+    },
+    {
+      "name": "DinoAUTO",
+      "url": "",
+      "description": "A desktop automation concept for browser and workflow management.",
+      "language": "Python",
+      "tags": [
+        "Automation",
+        "Python",
+        "Desktop"
+      ]
+    },
+    {
+      "name": "DinoStudy OS",
+      "url": "",
+      "description": "An offline-first study dashboard and productivity environment.",
+      "language": "HTML",
+      "tags": [
+        "Productivity",
+        "Offline",
+        "Dashboard"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/YOUR_USERNAME/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/dinovnmw",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/YOUR_USERNAME/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:YOUR_EMAIL@example.com",
+      "icon": "mail"
+    }
+  ],
+  "accent": "red",
+  "photoNote": "Replace profile/photo.png with a clear portrait. The uploaded favicon.ico is a small icon, not a portrait, so it is kept separately and not used as a face."
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="90" viewBox="0 0 1280 90"><defs><style>
+ text{font-family:JetBrains,'JetBrains Mono',monospace}.bg{fill:#050D1F}.border{stroke:#142E58;stroke-width:2;fill:none}
+ .title{fill:#F1F7FF;font-size:25px;font-weight:700}.body{fill:#F1F7FF;font-size:16px}.muted{fill:#8BAAD5;font-size:13px}
+ .tile{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-in-out infinite;animation-delay:var(--d,0s)}
+ @keyframes pop{0%,68%,100%{opacity:1;transform:scale(1)}78%,88%{opacity:0;transform:scale(.25)}94%{opacity:0;transform:scale(.25)}}
+ .sweep{animation:sweep 12s ease-in-out infinite}@keyframes sweep{0%,20%{transform:translateX(-300px);opacity:0}35%,65%{opacity:.6}80%,100%{transform:translateX(1400px);opacity:0}}
+ @media(prefers-reduced-motion:reduce){.tile,.sweep{animation:none!important;opacity:1!important;transform:none!important}}
+ </style></defs><rect class="bg" x="1" y="1" width="1278" height="88" rx="22"/><rect class="border" x="1" y="1" width="1278" height="88" rx="22"/><text x="42" y="55" class="title">Selected projects</text></svg>
