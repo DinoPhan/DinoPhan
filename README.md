@@ -1,4 +1,4 @@
-# DinoPhan | Gojo Blue Edition
+# DinoPhan | 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Pixel-square portrait and profile introduction"></picture>
 
